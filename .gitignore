@@ -1,0 +1,6 @@
+state.db
+secret.key
+bot.lock
+__pycache__/
+static/
+templates/

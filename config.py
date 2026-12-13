@@ -1,7 +1,7 @@
 # ====== НАСТРОЙКИ ======
 
 # Токен бота от @BotFather (пример: "123456:ABC-DEF...")
-BOT_TOKEN = "7537422196:AAHFVo1KE0wL7C13iRdFpwrklPGj4SQMDbo"
+BOT_TOKEN = ""  # токен задаётся в Render: Environment -> BOT_TOKEN
 # Юзернейм бота БЕЗ @. Можно оставить пустым: бот узнает сам.
 BOT_USERNAME = ""
 
