@@ -2,15 +2,17 @@
 import time
 
 import config
-from app import connect, tg_api as call
+from app import background_tick, connect, now, tg_api as call
 
 
 def pending(code):
     con = connect()
-    row = con.execute("SELECT 1 FROM logins WHERE code=? AND tg_id IS NULL AND created>?",
-                      (code, time.time() - 600)).fetchone()
-    con.close()
-    return bool(row)
+    try:
+        return bool(con.execute(
+            "SELECT 1 FROM logins WHERE code=? AND tg_id IS NULL AND created>?",
+            (code, now() - 600)).fetchone())
+    finally:
+        con.close()
 
 
 def handle(upd):
@@ -33,20 +35,22 @@ def handle(upd):
     if cb:
         user = cb["from"]
         con = connect()
-        with con:
-            ok = con.execute(
-                "UPDATE logins SET tg_id=?, name=?, username=? "
-                "WHERE code=? AND tg_id IS NULL AND created>?",
-                (user["id"], user.get("first_name", "Аноним"), user.get("username"),
-                 cb.get("data"), time.time() - 600)).rowcount
-        con.close()
+        try:
+            with con:
+                ok = con.execute(
+                    "UPDATE logins SET tg_id=?, name=?, username=? "
+                    "WHERE code=? AND tg_id IS NULL AND created>?",
+                    (user["id"], user.get("first_name", "Аноним"), user.get("username"),
+                     cb.get("data"), now() - 600)).rowcount
+        finally:
+            con.close()
         call("answerCallbackQuery", callback_query_id=cb["id"],
              text="Готово! Вернись на сайт ✅" if ok else "Ссылка устарела 😕")
 
 
 def main():
     if not config.BOT_TOKEN:
-        raise SystemExit("Впиши BOT_TOKEN в config.py")
+        raise SystemExit("Задай BOT_TOKEN (в Render: Environment)")
     offset = 0
     while True:
         try:
@@ -56,9 +60,12 @@ def main():
             print("Не могу подключиться к Telegram:", type(e).__name__)
             time.sleep(5)
     con = connect()
-    with con:
-        con.execute("INSERT OR REPLACE INTO settings VALUES('bot',?)", (name,))
-    con.close()
+    try:
+        with con:
+            con.execute("INSERT INTO settings(key,value) VALUES('bot',?) "
+                        "ON CONFLICT(key) DO UPDATE SET value=excluded.value", (name,))
+    finally:
+        con.close()
     print(f"Бот @{name} запущен 🤖")
     while True:
         try:
@@ -68,6 +75,7 @@ def main():
                     handle(upd)
                 except Exception as e:
                     print("Ошибка обработки:", type(e).__name__)
+            background_tick()  # автоочистка чата, даже если на сайт никто не заходит
         except Exception as e:
             print("Нет связи с Telegram:", type(e).__name__)
             time.sleep(5)
