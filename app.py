@@ -2354,21 +2354,21 @@ zLK1UxTg3WzcKxtOozNgZ4/u4xfC1ECeOLHfoTDHXLmyNOXLY33brcKXN2Zoz49ll6b5gqINOPUrleUg
 jUj+0EXw2gl5KtWZTPsk07o6qPCmBlkmfRmYbPnVEiq54lbIUy0jftVPVrJYsKo3zByQNSJ6uZsItzx76q9xIphel9PBrJnft/Ob
 c/8AUZeAEQ==""",
     "templates/base.html": """
-eNqdVctuJDUU3ecrTElRpaWkS+wQquodC9YsEYrcVbe7TKrKTdnVUei0lMmwABEpkwQxghkpPDUbkIYM0fQkJEh8gesX+AHmEzi2
-u/NCiIhFl9r29X2ce+5x/EYmU701IpbrsujF9ssKXg2ToG4CrIlnvbgkzVma81qRToJGD9beCnpLfrviJSXBWNDmSNY6YKmsNFUw
-2xSZzpOMxiKlNbdYFZXQghdrKuUFJW/Cvxa6oJ75uf3MnJnTdsfM2v048rtLcSGqDVZTkQQCbgOW1zRIgsmENXWxPpD1Sqg01yIN
-V9lAFORSCUU5jKjsF1R2R9Uw7LDp1Car0lqMdE/XWxOU3JTIsbv48w6M3ZprjhK7Osc6KSTSfE/Lmg+pOyT9rqZyJXRnYWd7O8x4
-vRFOU67TfIU6k2kczWPcTFzprYJUTqTvmb670E2VmmceR74HfZltwbNdUN2L0Y+CK5UEhRzKhesI5iifqTr9XzAxXqBxwT/6wRE4
-E+NFyFoMcx30JstMDFijqGbLUyQ0z6GkYGG4yYuCrOXEmXX7HNRKabuUFW0hoPUML1Qosi7UiFe918cHO8wcmcv2Qbvb7gFUu3td
-b19fESFC7aJCuofm0rxqd81s4bDKkNnydCnuN1rLilmG46pbBExkSeDaGDDHtCQwz9oDFHvRfm5esYiZX8ypOXeL9hP4vgiQ1t5R
-HHkP6AnQACYVH9twgNhltFrwPhVMVOz9lTAKV8PXx/vf2FrOzXNzYi7M83Y/7KzirAR1SDuLo++YeWTOUOtDWJ23e7C7NKfeTuVy
-5KyeHDLzFOcv8HtpZubCnwPOTDmDx2d/zfaZeYzEf0O8mT9PZVPpWpC32X/hbL5FrB34QbXeKqO0prnN0VNmvkfvEWZxjMH3qR7+
-xMwzFLE738cwf0yVv3fwIzNfgi27Fjkb/oObpAAB7B/HsXkfsRXKKrQUqumjhpTujjgEI1kYWtZ4QK+JUmUWazT2v7n3r/6BPoUu
-ALL+gZljgHGJNs8s+HcJ5OP0pVK34vCsBPHuEcoZ+mh/fv2Vg/+R+RUtQgstynfixZGllB95TDkklotqQbHSMgs6tD5A2Jyy9ZKU
-gjaplY69emNAnYEDsHTgWbbeha8PedtgVlWw4Q/9ls3ChV2KB1JqpAHmPHGp35IF9sdLZk4wpQfM/G6HBMywSH4KMj+80yCELRme
-i1xi9EZSQQx5qoWs/BDLRlvlqkaNno9qLrKMgLB/XVJVDwI25kVDDm279uI4n+953cPcuoYe2NH1enA1sTaF29rAnRAgwzHVC0mB
-VG9QLfjbUXR14FIBCF/sYXbQulOUOrPaxNoHDowT+7WdtFEcYl4unc5IbqutpZUZK8ONCq70w78X95JrPhp1P7x+E+YvDeqzzwII
-Y1/vpb8BKC0ccw==""",
+eNqdVc1u5EQQvucpGkuREykZixtC9tw4cOaIUNRj14yb2G7jbk80TEbKZjmAiJRNstoV7KLws2gvIIUs0c4mZJB4gvYr8ALsI/B1
+eyZ/CLHiMNZ0d3XVV1VffR2+lchYj0piqc6zbmi/LOPFIPKq2sOaeNINc9KcxSmvFOnIq3V//R2vu9RuFzynyBsK2iplpT0Wy0JT
+AbMtkeg0SmgoYlp3izVRCC14tq5inlH0NvxroTPqmp+bL8y5OWt2zLTZD4N2dynMRLHJKsoiT8Ctx9KK+pE3HrO6yjb6slrxleZa
+xP4a64uMHBRf5IOA8l5GeacsBv4qm0wsWBVXotRdXY3GSLnOgbGz+PMejN2aa44UOzrFOsokYH6gZcUH1BmQfl9TvuK7M391e9tP
+eLXpT2Ku43SFVseTMJjHuAlc6VFGKiXSbwjfXejESs2Rh0Hbg55MRvBsF1R1Q/Qj40pFXiYHcuE6gDnSZ6qK/1eZGM/QOO8f/eAI
+nIjhImQlBqn2uuNlJvqsVlSx5QkAzTHk5C0Mt3iWkbUcO7NOj4NaMW3nsqARAlrP8EKZIutClbzovj4+2GHmyMyae81us4ei2t3r
+fHv6iggBchcF4B6amXnV7JrpwmGRANnyZCns1VrLglmG46pbeEwkkefa6DHHtMgzz5sDJHvZfGlesYCZX8yZuXCL5jP4vvQAa+8o
+DFoP6AmqgZoUfGjDocQO0VrGe5QxUbAPV/zAX/NfH+9/a3O5MCfm1Fyak2bfX13DWQ7qkHYWR98z88CcI9f7sLpo9mA3M2etnUpl
+6ayeHDLzFOcv8HtppuayPUc5E+UMHp//Nd1n5jGA/4Z40/Y8lnWhK0Gtzf4LZ/MdYu3AD7JtrRJRZjLn8chZPfuGmYcI8TvczODs
+xBZ2ATyhuKK5u6OnzPwAmgDRwhM0os3q8Cdmntur833M/adUtPcOfmTmEVzu2iJbpB/d5A+4Yv84Os5bji1fFr5lW0Wf1KR0p+TQ
+lmhhaAnW1v6aU0Vi2wIO/DdN/9U/GkW+CwDUz5g5Rt1mYMTU9uku19o4PanUrTg8ycHRNwjlDNtof379levUA/MrGoBu2yrfiRcG
+ln2tOkAQoMZcFAs25paEkKyNPsKmlGzkpBRkTK2s2qs3ZtkZuALmrniW2HfL14MSbjIrQNhoD9sti8KFXQr7UmrAAMmeOOi3FIT9
+8ZKZUwz0AQOtZm4SbCU/B+/v32kQwuYML0sqMaWlVNBNHmshi3beZa2tyBVlredTnYokIVS4fYhiVfU9NuRZTa7adt3q6FwK5nkP
+Uusa0mGnvJWOq+G2EG7LCHeaAYRDqhbqA1XfpErwd4Pg6sBBQREe7mHM0LozpDq1Msaae64Yp/ZrO2mjuIq1yuokSXKbbSWtIlnF
+rpV3JTXt0/JGys7LsvPx9fMxf5SQn31BQBj70C/9Dap1M3Q=""",
     "templates/chat.html": """
 eNp1VD1PG0EQ7fkVq5MspAj7kiqRdbaE0qRJlyIdWt+tfSfuS3drYstYwqYgEQjnSylSBCUNTQpDMBiD4S/s/pLwE/Lmzo4xUYSM
 bnZn3sx7M7OdAhMtKUInZUaNp6LkysA3WKHbKbCaH9mbrBY5bdiW+6R6d/TxJ1Pf1Il+p8bqkuk9NdR9y8TViuV4W8z2eZpWDMcL
@@ -2403,20 +2403,20 @@ L6mMpdoSaYsrYaJ6tbVZx1If4XW64f0GopQkfL7Ic71OS/D8hT+Acd3MfWGUTk7y8+q+4NcIcPdrvkuF
 qR2u+Kst/IXUFO/Ov38LvcZp3roDdxh6PSwGEf7+IAJZ8ye37v1zqTcW+GoGlx+V73OelYeXCPYWxzzxiZjiZPfL4ZWG0Bx77AqP
 Xbgje4MOP/eXY+jnuRrM/OEXemt/AQh+5EE=""",
     "templates/country.html": """
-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""",
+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""",
     "templates/country_apply.html": """
 eNp9VMFu00AQvecrBktRLpCAxAk5/pVqY29qq45t7E1pFSKVlEqVmiqCCri0KT33YpqGWoQ4Ur5g9hf6A/AJzK7rtEEUKYq89sx7
 4/feuFcFviN44CRgtFjC667o+AZU+70qtPzQ3oJW6OzS2XRfWLfjT4BfMJUjvMIfmALO6U++kwO5hynO5b7ZoLKK6XjbYPssSZqG
@@ -2453,6 +2453,27 @@ qyaJ2N3bDByTxRKfkd1HglzYcf3KjsFh/+oEfu29/T1+RwkY6govkbd0JFainAtB1B/de7ry4OGT+48d
 QOi7Rx8SSUzSIUGSejpDJyP6AxJUBq0ArtVSIze55Ck4hEpXJ4hCCQZVKUhDdBtQ5SY4VzeuiTmbDRomy7EHeREQiBS9HM/GbNrR
 gPzegxz3OZQrqsfwPinageDnMfgbyoQblFO7dl66eVUBIW/0KyyBZ3JqvKJkFLnbJSX9DzdaaS5vOsJXBumfIyRRo8G2EtLL/39G
 pm3vNDJSI+w+CeeU1HdGgr+mxbN1nmaOuvJNK+ZKN3lpnF6ABujci5EcH5GsLw++7IRB0fpzGvFvFu2bZ6szXPgD49r7ww==""",
+    "templates/diplomacy.html": """
+eNrVV91uE0cUvs9TjFaKDCrYSVArFGz3QRBC6/U4XmW9u93dAFYaycQqLZDGNEmligIp/YHeVHICJg4kRuoTzL5CXqA8Qr9zZr1Z
+O06UokpVbyzP7Jnz851zvjmzPC3knUi61VAYFTOU+XrUcAwxvbI8LSqOZy2KildtYl2sz5Y/bP/6VKgt1Vfv1Ts1UAeqG6+qftwR
+qi/ULnb21WH8sFiA7BQUhDISjlkRJbGcMx2nmZvPsYr4rhrE62ovdyl32wywe/R4669+J1WhuvjiyqUoMB0+88Mjgd2e2o9X45bq
+wngfhnvxam4FrpEpuyZMK7LdBXK1at8SlmOGYcmwzKBqlIv1K3B+/Uc28ot6z0p2oaYHtX3Vg8dXytljVbthlBHpIL4Lk23Ee6gG
+Ij3I1tW7eF3wd9pE3IzCJrSSSDduxet5oZ5ihWNxR70ZWqNDX7OOLsWAFbx6T/r76jWEBgzuKwJWHcxz5IQYlB7QP4JcHcQPoQin
+yA4s78GbTrx6SZwiGbfxoU/AsW/r8WqahXyxgMjLU8WaFzSGAATebRFGprVoiIaM6l61ZPheGBmMsueWDJzxHa9hWs0CtgCx7fpL
+kYiaviwZdbtala4hXLOBlRUGNUPcMp0lLJaXBa3FyopRHkncl450F6J6eVZ4AYouDCmToXSkFSV6zNAQVTMyLwfyi5KhNhDYDsJs
+AXbEskvRZPPRFh+2v7uXHInsyIEK9QyBEyg6F0K9hehbqrqRTH6OeDyfAh26jWoYO5qVP2q9KBb0gTJiApDCErabKclRbQRC3q4y
+CPyfAsQqqwQ9SXpwtqBR4E0nlLR1OtgE0rEV7cD1mRupNVYM0NE2o+hGZrAgozMQPhvY55OxpOVENM+Sn4ilFf5bOE5xp4dRkxyv
+2qHvmM35miPvXFsw/fmr/p1rtLh8O8CKfuB+ZSmKYDaBGPU+9AD8ZaQ9I0E1Qyp7pnbiB2hgJot47Zge28WC1naGViJLI6HbbQDT
+Ay8QJ7xJlA1b9xyqKoE0F1MXF+rUxNC8sSXUTwB8D4paTAn/UK8vTUue1Pv9A45+ktPonH7cOlbNrFMsEOski4QPpCsbzZuOSZfS
+6Wze2WdyTQl6jMw/mswiFvzP+ezsbnsZr9GlAfJnVDsTW+yE0P+eo6gmTsfsHt/Ja5PwekxUgztwnW7KHuCgu5unF01BSQNMhPGF
+VjsOnkPgjZXqCQSdDIJOHrOQdLAUf+4JNNqq4N1K8+a5oB32YpZt1KPxEIQmoEyb6QY7Mdxw94OWxGcC00hXzw00bHRHqg8jzHMe
+HLoY4wDcIL5PvfyKv79Bi0NKfMLzS/p1SCPcj+wb5pI2Ph8yHVCfwgzVprYGeNvkgx4fMa3M5K8etTZn83Owvk1IJSke1jL+zs5A
+Yu7T6fyQR+g3UzkjRVSfA2Fs/j7OS0wYMbDC9ySrHmXVq9VkcAr3sJlloQdZQKMHWWp7L79ou9VSiUZd23QtmdOtkEtZ8QkRYA6J
+nhfFCmnx8jWX814pi6N7G+luNNwd4UUv37BdmaWTMZI7B71xaAU2klTmxxDdGTeXZUkfNwEj3Uc6O7oon3x1jjulKi0HEY7fKjR5
+oYwoZ4f6Lhmv7kyyjwshoaGxFApd/U9p8tYD/Vg9qP1sLekeTCpo7VuhfoYUMcl9nuS5NlHV8TeTiimgYgrgyMRSouY3K9eDPK6m
+aCm8kamLIG+mdYFaH25W0s1i6JvuSD8TpRxOeGvwwej6HKkXF5LVDK84+gE/EtCgyadZ/WlPdS+CeWClfE5EN9DHvbFnWrzG76Kk
+ASbgqgvbN23dbozyyz+4r0YfMclLbC3DTYz0BFg19j5hnypOutbXuIqC4AXjOS+SRPhIxI2EnXWHb/02EVPudp9BLc9oVC5AeuOZ
+UK8h2YbkDp6wx1LFmZQJ8JIl0BEcqiZ3kfM5jsopXKaf49MrU38DGessVA==""",
     "templates/index.html": """
 eNptVE1vE0kQvftXFCNZk6BonI8bGo/EGYkDHKNoNZ5p27Npe0zPgEDZSCEBAQtLRMgq0korCwTckAzEYBJiS/AHuv/C/oL8hH3V
 4xib5JJMl19VV733ujbKJO7moh1n5NTCTHjNvCUdKm9ulKkm02idaml8D+eSn7QaFMkwy6pOU6jUoUxFVWdjg24r+Vs9VXNulod5
@@ -2799,6 +2820,12 @@ f"""CREATE TABLE IF NOT EXISTS ideologies(
  created_by INTEGER, created_at BIGINT)""",
 """CREATE TABLE IF NOT EXISTS country_ideologies(
  country_id INTEGER NOT NULL, ideology_id INTEGER NOT NULL, PRIMARY KEY(country_id, ideology_id))""",
+"""CREATE TABLE IF NOT EXISTS diplomacy(
+ country_a INTEGER NOT NULL, country_b INTEGER NOT NULL, status TEXT NOT NULL, since BIGINT,
+ PRIMARY KEY(country_a, country_b))""",
+f"""CREATE TABLE IF NOT EXISTS diplo_offers(
+ id {PK}, kind TEXT NOT NULL, from_id INTEGER NOT NULL, to_id INTEGER NOT NULL,
+ status TEXT NOT NULL DEFAULT 'pending', created_at BIGINT)""",
 """CREATE TABLE IF NOT EXISTS country_ministers(
  country_id INTEGER NOT NULL, user_id INTEGER NOT NULL, PRIMARY KEY(country_id, user_id))""",
 ]
@@ -3574,7 +3601,8 @@ def lose_army(uid, share):
         "WHERE i.user_id=? AND s.power>0", (uid,)).fetchall()
     lost = 0
     for r in rows:
-        n = sum(random.random() < share for _ in range(r["qty"]))
+        n = (sum(random.random() < share for _ in range(r["qty"])) if r["qty"] <= 2000
+             else int(r["qty"] * share))
         if n:
             take_item(uid, r["shop_id"], n)
             lost += n
@@ -3588,6 +3616,9 @@ def attack(lid):
     me = g.user["id"]
     if not land or land["owner_id"] == me or land["is_state"] or (land["is_test"] and not boss()):
         return done("Эту землю атаковать нельзя 🙃", "lands", ok=False)
+    mine_c, theirs_c = citizen_country(me), citizen_country(land["owner_id"]) if land["owner_id"] else None
+    if mine_c and theirs_c and mine_c["id"] != theirs_c["id"] and relation(mine_c["id"], theirs_c["id"]) == "ally":
+        return done("Это земля союзника, на друзей не нападаем 🤝", "lands", ok=False)
     wait = COOLDOWN - (time.time() - (g.user["last_attack"] or 0))
     if wait > 0:
         return done(f"Армия отдыхает 😴 Ещё {int(wait // 60) + 1} мин.", "lands", ok=False)
@@ -4893,6 +4924,315 @@ def ideology_add():
                                        1 if request.form.get("virtual") else 0, g.user["id"], now()))
     alog("идеология", f"добавлена {name}")
     return done(f"Идеология «{name}» добавлена ✅", "admin_countries")
+
+
+# ====================== ЭЩКЕРИЯ 2.0: ДИПЛОМАТИЯ И ВОЙНЫ ======================
+
+# Пары идеологий: несовместимые дают напряжение, совместимые дают бонус к союзу.
+def _pairs(text):
+    return {frozenset(p.split("|")) for p in text.strip().split("\n") if p}
+
+
+INCOMPAT = _pairs("""Коммунизм|Анархо-капитализм
+Коммунизм|Фашизм
+Коммунизм|Монархизм
+Коммунизм|Либертарианство
+Коммунизм|Национализм
+Фашизм|Либерализм
+Фашизм|Пацифизм
+Фашизм|Эгалитаризм
+Фашизм|Анархизм
+Милитаризм|Пацифизм
+Изоляционизм|Глобализм
+Изоляционизм|Экспансионизм
+Теократия|Либерализм
+Монархизм|Республиканизм
+Анархизм|Монархизм
+Элитаризм|Эгалитаризм
+Национализм|Глобализм
+Консерватизм|Прогрессивизм
+Анархо-капитализм|Социализм""")
+COMPAT = _pairs("""Коммунизм|Социализм
+Коммунизм|Синдикализм
+Социал-демократия|Либерализм
+Социал-демократия|Прогрессивизм
+Либерализм|Либертарианство
+Либерализм|Глобализм
+Консерватизм|Монархизм
+Консерватизм|Национал-консерватизм
+Национал-консерватизм|Национализм
+Милитаризм|Экспансионизм
+Экологизм|Пацифизм
+Экологизм|Прогрессивизм
+Феминизм|Эгалитаризм
+Синдикализм|Анархизм
+Технократия|Элитаризм
+Либертарианство|Анархо-капитализм
+Эщкерианство|Скибидизм
+Эщкерианство|Турбо-империализм
+Скибидизм|Окакизм
+Корпоративизм|Национал-солидаризм
+Популизм|Эгалитаризм""")
+WAR_COOLDOWN = 6 * 3600
+
+
+def tension(a_id, b_id):
+    """(несовместимых пар, совместимых пар, итог). Итог > 0 = напряжение, < 0 = дружба."""
+    an = {i["name"] for i in ideologies_of(a_id)}
+    bn = {i["name"] for i in ideologies_of(b_id)}
+    bad = good = 0
+    for x in an:
+        for y in bn:
+            if x == y or frozenset((x, y)) in COMPAT:
+                good += 1
+            elif frozenset((x, y)) in INCOMPAT:
+                bad += 1
+    return bad, good, bad - good
+
+
+def ally_bonus(a_id, b_id):
+    """Бонус к силе союзника: +5% за каждую «чистую» совместимую пару, максимум +25%."""
+    bad, good, _ = tension(a_id, b_id)
+    return min(0.25, max(0, good - bad) * 0.05)
+
+
+def pair(a, b):
+    return (a, b) if a < b else (b, a)
+
+
+def relation(a, b):
+    r = db().execute("SELECT status FROM diplomacy WHERE country_a=? AND country_b=?", pair(a, b)).fetchone()
+    return r["status"] if r else "neutral"
+
+
+def set_relation(a, b, status):
+    x, y = pair(a, b)
+    db().execute("DELETE FROM diplomacy WHERE country_a=? AND country_b=?", (x, y))
+    if status != "neutral":
+        db().execute("INSERT INTO diplomacy(country_a,country_b,status,since) VALUES(?,?,?,?)",
+                     (x, y, status, now()))
+
+
+def allies_of(cid):
+    out = []
+    for r in db().execute("SELECT * FROM diplomacy WHERE status='ally' AND (country_a=? OR country_b=?)",
+                          (cid, cid)).fetchall():
+        out.append(r["country_b"] if r["country_a"] == cid else r["country_a"])
+    return out
+
+
+def country_power(cid):
+    return sum(power_of(r["user_id"]) for r in db().execute(
+        "SELECT user_id FROM citizenship WHERE country_id=? AND status='active'", (cid,)).fetchall())
+
+
+def war_power(cid):
+    """Своя мощь + поддержка союзников (20% их мощи плюс идеологический бонус)."""
+    total = country_power(cid)
+    for al in allies_of(cid):
+        c = db().execute("SELECT status FROM countries WHERE id=?", (al,)).fetchone()
+        if c and c["status"] == "active":
+            total += int(country_power(al) * (0.20 + ally_bonus(cid, al)))
+    return total
+
+
+def acting_countries():
+    """Страны, от имени которых можно управлять дипломатией: правитель свою, Главарь любую."""
+    if not g.user:
+        return []
+    q_ = "SELECT * FROM countries WHERE status='active' "
+    if boss():
+        return db().execute(q_ + "ORDER BY name").fetchall()
+    return db().execute(q_ + "AND ruler_id=?", (g.user["id"],)).fetchall()
+
+
+def pick_acting():
+    cs = acting_countries()
+    cid = parse_int(request.form.get("as"), 1, 10**9)
+    if len(cs) == 1 and not boss():
+        return cs[0]
+    for c in cs:
+        if c["id"] == cid:
+            return c
+    return None
+
+
+def cname(cid):
+    r = db().execute("SELECT name FROM countries WHERE id=?", (cid,)).fetchone()
+    return r["name"] if r else "?"
+
+
+@app.route("/diplomacy")
+def diplomacy():
+    cs = db().execute("SELECT * FROM countries WHERE status='active' ORDER BY name").fetchall()
+    names = {c["id"]: c["name"] for c in cs}
+    rels = [dict(r, an=names.get(r["country_a"], "?"), bn=names.get(r["country_b"], "?"),
+                 t=tension(r["country_a"], r["country_b"]))
+            for r in db().execute("SELECT * FROM diplomacy ORDER BY since DESC").fetchall()
+            if r["country_a"] in names and r["country_b"] in names]
+    pairs = []
+    for i, a in enumerate(cs):
+        for b in cs[i + 1:]:
+            pairs.append(dict(an=a["name"], bn=b["name"], st=relation(a["id"], b["id"]),
+                              t=tension(a["id"], b["id"])))
+    pairs = pairs[:40]
+    acting = acting_countries()
+    aids = [c["id"] for c in acting]
+    offers = []
+    for o in db().execute("SELECT * FROM diplo_offers WHERE status='pending' ORDER BY id DESC").fetchall():
+        if o["from_id"] in names and o["to_id"] in names:
+            offers.append(dict(o, fn=names[o["from_id"]], tn=names[o["to_id"]],
+                               mine=o["to_id"] in aids))
+    enemy_lands = []
+    for c in acting:
+        for e in cs:
+            if e["id"] != c["id"] and relation(c["id"], e["id"]) == "war":
+                for l in db().execute(
+                        "SELECT l.id,l.name,l.defense FROM lands l JOIN citizenship z ON z.user_id=l.owner_id "
+                        "WHERE z.country_id=? AND z.status='active' AND l.is_state=0 AND l.is_test=0",
+                        (e["id"],)).fetchall():
+                    enemy_lands.append(dict(l, label=f"{l['name']} ({e['name']}) 🛡️{l['defense']}",
+                                            by=c["id"], by_name=c["name"]))
+    return render_template("diplomacy.html", cs=cs, rels=rels, pairs=pairs, acting=acting, offers=offers,
+                           enemy_lands=enemy_lands)
+
+
+@app.post("/diplomacy/act")
+@login_required
+def diplomacy_act():
+    me_c = pick_acting()
+    tid = parse_int(request.form.get("target"), 1, 10**9)
+    act = request.form.get("act")
+    tgt = db().execute("SELECT * FROM countries WHERE id=? AND status='active'", (tid,)).fetchone() if tid else None
+    if not me_c:
+        return done("Выбери страну, от имени которой действуешь 👆", "diplomacy", ok=False)
+    if not tgt or tgt["id"] == me_c["id"]:
+        return done("Выбери другую страну 👆", "diplomacy", ok=False)
+    st = relation(me_c["id"], tgt["id"])
+    A, B = me_c["name"], tgt["name"]
+    pending = db().execute("SELECT 1 FROM diplo_offers WHERE status='pending' AND ((from_id=? AND to_id=?) "
+                           "OR (from_id=? AND to_id=?))", (me_c["id"], tgt["id"], tgt["id"], me_c["id"])).fetchone()
+    if act == "war":
+        if st == "war":
+            return done("Вы уже воюете ⚔️", "diplomacy", ok=False)
+        if st == "ally":
+            return done("Сначала разорви союз 💔", "diplomacy", ok=False)
+        set_relation(me_c["id"], tgt["id"], "war")
+        db().execute("UPDATE diplo_offers SET status='cancelled' WHERE status='pending' AND "
+                     "((from_id=? AND to_id=?) OR (from_id=? AND to_id=?))",
+                     (me_c["id"], tgt["id"], tgt["id"], me_c["id"]))
+        alog("война", f"{A} → {B}")
+        news(f"⚔️ {A} объявила войну {B}!")
+        announce(f"⚔️ Страна «{A}» объявила войну стране «{B}»!")
+        return done(f"Война объявлена: {A} против {B} ⚔️", "diplomacy")
+    if act == "ally":
+        if st != "neutral":
+            return done("Союз возможен только между нейтральными странами 🤝", "diplomacy", ok=False)
+        if pending:
+            return done("Предложение уже отправлено или ждёт ответа ⏳", "diplomacy", ok=False)
+        db().execute("INSERT INTO diplo_offers(kind,from_id,to_id,created_at) VALUES('alliance',?,?,?)",
+                     (me_c["id"], tgt["id"], now()))
+        notify_leaders(f"🤝 Страна «{A}» предложила союз стране «{B}»", tgt["id"])
+        news(f"🤝 {A} предложила союз {B}")
+        return done(f"Предложение союза отправлено в «{B}» 🤝", "diplomacy")
+    if act == "break":
+        if st != "ally":
+            return done("Вы не в союзе 🤷", "diplomacy", ok=False)
+        set_relation(me_c["id"], tgt["id"], "neutral")
+        alog("союз разорван", f"{A} ✂️ {B}")
+        news(f"💔 {A} разорвала союз с {B}")
+        notify_leaders(f"💔 Страна «{A}» разорвала союз со страной «{B}»", tgt["id"], me_c["id"])
+        return done("Союз разорван 💔", "diplomacy")
+    if act == "peace":
+        if st != "war":
+            return done("Вы не воюете 🕊️", "diplomacy", ok=False)
+        if pending:
+            return done("Предложение мира уже отправлено ⏳", "diplomacy", ok=False)
+        db().execute("INSERT INTO diplo_offers(kind,from_id,to_id,created_at) VALUES('peace',?,?,?)",
+                     (me_c["id"], tgt["id"], now()))
+        notify_leaders(f"🕊️ Страна «{A}» предлагает мир стране «{B}»", tgt["id"])
+        return done(f"Предложение мира отправлено в «{B}» 🕊️", "diplomacy")
+    abort(400)
+
+
+@app.post("/diplomacy/offer/<int:oid>")
+@login_required
+def diplomacy_offer(oid):
+    o = db().execute("SELECT * FROM diplo_offers WHERE id=? AND status='pending'", (oid,)).fetchone()
+    if not o:
+        return done("Предложение уже закрыто 🤷", "diplomacy", ok=False)
+    to = db().execute("SELECT * FROM countries WHERE id=? AND status='active'", (o["to_id"],)).fetchone()
+    if not to or not (boss() or to["ruler_id"] == g.user["id"]):
+        return done("Ответить может только правитель этой страны (или Главарь) 🚫", "diplomacy", ok=False)
+    fr = cname(o["from_id"])
+    if request.form.get("act") == "accept":
+        st = relation(o["from_id"], o["to_id"])
+        if (o["kind"] == "alliance" and st != "neutral") or (o["kind"] == "peace" and st != "war"):
+            db().execute("UPDATE diplo_offers SET status='cancelled' WHERE id=?", (oid,))
+            return done("Ситуация изменилась, предложение недействительно 🤷", "diplomacy", ok=False)
+        set_relation(o["from_id"], o["to_id"], "ally" if o["kind"] == "alliance" else "neutral")
+        db().execute("UPDATE diplo_offers SET status='accepted' WHERE id=?", (oid,))
+        if o["kind"] == "alliance":
+            b = ally_bonus(o["from_id"], o["to_id"])
+            news(f"🤝 Союз: {fr} и {to['name']}!")
+            announce(f"🤝 Заключён союз между «{fr}» и «{to['name']}»! Бонус идеологий: +{int(b * 100)}% к помощи.")
+        else:
+            news(f"🕊️ Мир между {fr} и {to['name']}")
+            announce(f"🕊️ Война между «{fr}» и «{to['name']}» окончена: заключён мир!")
+        alog("дипломатия", f"{o['kind']} принят: {fr} / {to['name']}")
+        return done("Принято ✅", "diplomacy")
+    db().execute("UPDATE diplo_offers SET status='declined' WHERE id=?", (oid,))
+    notify_leaders(f"❌ Страна «{to['name']}» отклонила предложение страны «{fr}»", o["from_id"])
+    return done("Отклонено", "diplomacy")
+
+
+@app.post("/diplomacy/attack")
+@login_required
+def diplomacy_attack():
+    me_c = pick_acting()
+    land = db().execute("SELECT * FROM lands WHERE id=?", (parse_int(request.form.get("land"), 1, 10**9) or 0,)).fetchone()
+    if not me_c:
+        return done("Выбери страну 👆", "diplomacy", ok=False)
+    z = db().execute("SELECT z.country_id FROM citizenship z WHERE z.user_id=? AND z.status='active'",
+                     (land["owner_id"],)).fetchone() if land and land["owner_id"] else None
+    if (not z or relation(me_c["id"], z["country_id"]) != "war" or land["is_state"] or land["is_test"]):
+        return done("Атаковать можно только земли страны, с которой идёт война ⚔️", "diplomacy", ok=False)
+    en = db().execute("SELECT * FROM countries WHERE id=?", (z["country_id"],)).fetchone()
+    key = f"warcd|{me_c['id']}"
+    wait = WAR_COOLDOWN - (now() - int(setting(key, "0") or 0))
+    if wait > 0:
+        return done(f"Армия страны отдыхает 😴 Ещё {int(wait // 60) + 1} мин.", "diplomacy", ok=False)
+    atk = war_power(me_c["id"])
+    if not atk:
+        return done("У страны нет армии и оружия 🤷", "diplomacy", ok=False)
+    set_setting(key, now())
+    dfn = land["defense"] + war_power(en["id"])
+    a, d = atk * random.uniform(0.8, 1.2), dfn * random.uniform(0.8, 1.2)
+    owner = land["owner_id"]
+    win = a > d
+    wl, ll = (random.uniform(0.10, 0.17), random.uniform(0.18, 0.25))
+    ap, dp = (wl, ll) if win else (ll, wl)
+    lost_a = sum(lose_army(r["user_id"], ap) for r in db().execute(
+        "SELECT user_id FROM citizenship WHERE country_id=? AND status='active'", (me_c["id"],)).fetchall())
+    lost_d = sum(lose_army(r["user_id"], dp) for r in db().execute(
+        "SELECT user_id FROM citizenship WHERE country_id=? AND status='active'", (en["id"],)).fetchall())
+    if win:
+        db().execute("UPDATE lands SET owner_id=?, is_captured=1, hidden=0 WHERE id=?", (me_c["ruler_id"], land["id"]))
+        for o in db().execute("SELECT image FROM offers WHERE land_id=?", (land["id"],)).fetchall():
+            drop_image(o["image"])
+        db().execute("DELETE FROM offers WHERE land_id=?", (land["id"],))
+        if db().execute("SELECT 1 FROM countries WHERE capital_land_id=?", (land["id"],)).fetchone():
+            db().execute("UPDATE countries SET capital_land_id=NULL WHERE capital_land_id=?", (land["id"],))
+        notify(owner, f"⚔️ Страна «{me_c['name']}» захватила твою землю {land['name']}!")
+        news(f"⚔️ {me_c['name']} захватила {land['name']} у {en['name']}!")
+        announce(f"⚔️ Война: «{me_c['name']}» захватила «{land['name']}» у «{en['name']}»!")
+        msg = f"ПОБЕДА 🏆 {land['name']} захвачена. Потери: у вас {lost_a}, у врага {lost_d}"
+    else:
+        news(f"🛡️ {en['name']} отбила атаку {me_c['name']} на {land['name']}")
+        notify_leaders(f"🛡️ Атака страны «{me_c['name']}» на {land['name']} отбита", en["id"])
+        msg = f"Атака отбита 💀 Потери: у вас {lost_a}, у врага {lost_d}"
+    alog("война", f"{me_c['name']} → {land['name']} ({en['name']}): {'победа' if win else 'поражение'}")
+    return done(msg, "diplomacy")
 
 
 init_db()
